@@ -1,9 +1,9 @@
 import os
 
-LINE = ("My phone hit 3 percent, flashed red like it meant it, and now I'm typing "
-        "every word like it's my last.")
+LINE = ("3% left, and you're using my flashlight to find the charger you lost at "
+        "the airport. I'm not dying, Kevin. I'm being murdered.")
 
-assert 1 <= len(LINE) <= 200, len(LINE)
+assert 1 <= len(LINE) <= 140, len(LINE)
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
